@@ -1,0 +1,21 @@
+{
+  "name": "SHIVAMGRAPH — मनोविज्ञान, आत्म-विकास और डिजिटल चेतना",
+  "short_name": "SHIVAMGRAPH",
+  "description": "1000+ SEO-optimized हिंदी psychology, self-growth और digital consciousness blogs। YouTube @shivamgraph से जुड़े।",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0a0a0a",
+  "orientation": "portrait",
+  "lang": "hi",
+  "categories": ["education", "lifestyle", "health"],
+  "icons": [
+    {
+      "src": "/images/brand-hero.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
